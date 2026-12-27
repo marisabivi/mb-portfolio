@@ -26,6 +26,12 @@ baseurl: "" # the subpath of your site, e.g. /blog
 url: "" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: bivmari
 github_username:  marisabivi
+timezone: America/Toronto
+
+# Social Media Links (add these lines below)
+linkedin: https://www.linkedin.com/in/marisa-bivi-62844b96/
+behance: https://www.behance.net/bivma
+instagram: https://www.instagram.com/bivmari/
 
 # Build settings
 theme: minima
@@ -40,14 +46,21 @@ plugins:
 # Excluded items can be processed by explicitly listing the directories or
 # their entries' file path in the `include:` list.
 #
-# exclude:
-#   - .sass-cache/
-#   - .jekyll-cache/
-#   - gemfiles/
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules/
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+# Exclude from output (keep in Git but don't include in site)
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - _layouts/
+  - _drafts/
+
+# Include custom directories
+include:
+  - _includes/

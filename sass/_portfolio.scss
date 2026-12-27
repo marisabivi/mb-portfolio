@@ -617,6 +617,7 @@
     font-family: $heading-font;
     color: $yellow;
 
+
     &:hover {
       color: $main-color;
     }
@@ -632,6 +633,7 @@
   .page-next i {
     font-size: 22px;
     position: absolute;
+    -webkit-text-stroke: 1px #333333;
   }
 
   .page-prev {

@@ -1,0 +1,53 @@
+<header class="nav-type-2">
+  <nav class="navbar navbar-static-top">
+    <div class="navigation">
+      <div class="container relative">
+
+        <div class="row">
+
+          <div class="navbar-header">
+            <!-- Logo -->
+            <div class="logo-container">
+              <div class="logo-wrap">
+                <!-- <a href="{{ site.baseurl }}/">
+                  <img class="logo-dark" src="{{ "/img/logo_dark.png" | relative_url }}" alt="logo">
+                </a> -->
+              </div>
+            </div>
+            <button type="button" class="navbar-tog" data-toggle="collapse" data-target="#navbar-collapse">
+              <span class="sr-only">Toggle navigation</span>
+              <span class="icon-bar"></span>
+              <span class="icon-bar"></span>
+              <span class="icon-bar"></span>
+            </button>
+          </div> <!-- end navbar-header -->
+
+          <div class="nav-wrap right">
+            <div class="collapse navbar-collapse text-center" id="navbar-collapse">
+
+              <ul class="nav navbar-nav navbar-right">
+                <!-- Main Navigation -->
+                {% for item in site.data.navigation.nav %}
+                  <li>
+                    <a href="{{ item.url }}">{{ item.title }}</a>
+                  </li>
+                {% endfor %}
+
+                <!-- Social Icons
+                <li class="nav-social-icons nav-right hidden-sm hidden-xs">
+                  <div class="social-icons nobase dark">
+                    {% for item in site.data.navigation.social %}
+                      <a href="{{ item.url }}"><i class="{{ item.icon }}"></i></a>
+                    {% endfor %}
+                  </div>
+                </li>  -->
+
+              </ul> <!-- end menu -->
+            </div> <!-- end collapse -->
+          </div> <!-- end col -->
+
+        </div> <!-- end row -->
+      </div> <!-- end container -->
+    </div> <!-- end navigation -->
+  </nav> <!-- end navbar -->
+</header>
